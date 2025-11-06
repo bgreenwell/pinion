@@ -1,6 +1,21 @@
 # Flappy Bird - Rust Edition
 
+[![Rust](https://img.shields.io/badge/rust-1.75%2B-orange.svg)](https://www.rust-lang.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Build Status](https://github.com/bgreenwell/pinion/actions/workflows/rust.yml/badge.svg)](https://github.com/bgreenwell/pinion/actions/workflows/rust.yml)
+
 A classic Flappy Bird clone built with Rust and Macroquad.
+
+## Gameplay
+
+![Gameplay Screenshot](assets/screenshot.png)
+
+## How to Play
+
+- **SPACE**: Jump (in menu and during gameplay)
+- **R**: Restart after game over
+- Navigate through the green pipes without hitting them!
+- Try to beat your high score!
 
 ## Quick Start
 
@@ -11,13 +26,6 @@ cargo run
 # Build and run (release mode - better performance)
 cargo run --release
 ```
-
-## How to Play
-
-- **SPACE**: Jump (in menu and during gameplay)
-- **R**: Restart after game over
-- Navigate through the green pipes without hitting them!
-- Try to beat your high score!
 
 ## Game Features
 
