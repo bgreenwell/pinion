@@ -98,3 +98,5 @@ cargo build --release
 ## License
 
 MIT - Feel free to use this for teaching or personal projects!
+
+<!-- beefed up by Gemini -->
